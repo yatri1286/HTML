@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple HTML Form</title>
+</head>
+<body bgcolor="#eaf2f8" text="#0f2a44">
+
+    <h2><font color="#0e7c7b" face="arial">Registration Form</font></h2>
+
+    <!-- Form submit hone par succes.html page khulega -->
+    <form action="succes.html">
+
+        <!-- Name input. required = bharna jaruri hai -->
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Tamaru naam lakho" required><br><br>
+
+        <!-- Email input -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br><br>
+
+        <!-- Password input (likha hua dikhai nahi deta) -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <!-- Radio button: dono me se ek hi chun sakte hain -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <!-- Submit = form bhejna, Reset = form saaf karna -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
